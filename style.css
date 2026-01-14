@@ -1,0 +1,112 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+ @media  screen and (max-width: 600px) {
+     body{
+        flex-wrap: wrap;
+     }
+
+   
+    
+ }
+
+header {
+    background-color: #0a0a0a;
+    color: #fff;
+    padding: 1rem;
+    text-align: center;
+    height: 140px;
+}
+
+h1{
+    padding-right:1500px ;
+    color: white;
+     width: 100px;
+
+}
+
+ nav ul {
+         list-style-type: none; 
+        margin-top: -80px;
+        padding-top: 0px;
+        display: flex; 
+        justify-content: space-evenly;
+        
+        
+    }
+    
+
+    
+    nav ul li a {
+        display: block; 
+        color: white;
+        text-align: center;
+        padding: 14px 16px;
+        text-decoration: none;
+        margin-top: 0px;
+
+    }
+
+    
+    nav ul li a:hover {
+        background-color: #111;
+        
+    }
+
+main {
+    padding: 2rem;
+    text-align: center;
+    background-color:red;
+
+}
+
+footer {
+    background-color: #333;
+    color: #fff;
+    text-align: center;
+    padding: 1rem;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
+
+#menu-page {
+    background-image: url('./menu.pic');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+
+main2{
+    padding: 2rem;
+    text-align: center;
+}
+a>img{
+
+  position: absolute;
+  width: 50px;
+  height: 50px;
+  border-radius: 100px;
+  right: 30px;
+  bottom: 20px;
+  position: fixed;
+}
+form{
+    background-color: black;
+    color: red;
+
+}
+marquee{
+    justify-content: space-evenly;
+}
+
+.dot{
+    display: flex;
+    
+    justify-content: space-evenly;
+}
